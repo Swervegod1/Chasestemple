@@ -1,54 +1,145 @@
-<p align="center">
-   <img height="350" alt="is-a.dev Banner" src="https://raw.githubusercontent.com/is-a-dev/register/main/media/banner.png">
-</p>
+<div align="center">
 
-<p align="center">
-   <img alt="Domains" src="https://img.shields.io/github/directory-file-count/is-a-dev/register/domains?color=5c46eb&label=domains&style=for-the-badge">
-   <img alt="Open Pull Requests" src="https://img.shields.io/github/issues-raw/is-a-dev/register?color=5c46eb&label=issues&style=for-the-badge">
-   <img alt="Open Issues" src="https://img.shields.io/github/issues-pr-raw/is-a-dev/register?color=5c46eb&label=pull%20requests&style=for-the-badge">
-   <br>
-</p>
+# CHASE WILLIAM STEMPLE
+### AI & Automation · Software & Web · Cybersecurity · Technical Operations
 
-<h1 align="center">is-a.dev</h1>
+**Founder. Builder. Creative Director. Retired U.S. Army Staff Sergeant.**
 
-<p align="center"><strong>is-a.dev</strong> is a service that allows developers to get a sweet-looking <code>.is-a.dev</code> subdomain for their personal websites.</p>
-<p align="center">📕 <a href="https://docs.is-a.dev">Documentation</a> &bull; 📜 <a href="https://is-a.dev/terms">Terms of Service</a> &bull; 💖 <a href="https://donate.is-a.dev">Donate</a></p>
+*I turn ambitious ideas into practical systems, digital products, and experiences people can use.*
 
----
+[![Portfolio](https://img.shields.io/badge/EXPLORE-77_PUBLIC_REPOSITORIES-111827?style=for-the-badge)](REPOSITORIES.md)
+[![Resume](https://img.shields.io/badge/READ-PROFESSIONAL_RESUME-2563EB?style=for-the-badge)](RESUME.md)
+[![Contact](https://img.shields.io/badge/LET'S-BUILD_SOMETHING-16A34A?style=for-the-badge)](mailto:Chase@crownandconcrete.com)
 
-## 📢 Announcements
-Please join our [Discord server](https://discord.gg/is-a-dev-830872854677422150) for announcements, service updates, and downtime notifications regarding the service.
+**Virginia Beach, Virginia** · [GitHub @Swervegod1](https://github.com/Swervegod1) · [Crown & Concrete](https://crownandconcrete.com)
 
-Only critical announcements are posted on GitHub, everything else is posted on our Discord server.
+[Selected projects](#selected-projects) · [What I bring](#what-i-bring) · [Experience](#experience) · [Ventures](#ventures--community) · [All repositories](REPOSITORIES.md)
+
+</div>
 
 ---
 
-> [!NOTE]
-> We've launched another free subdomain service! Claim your `.is-a.bot` subdomain [here](https://github.com/free-domains/is-a.bot).
+## Build systems. Create culture. Expand access.
+
+I'm Chase: a technology builder and entrepreneur working across AI automation, web development, security-conscious operations, digital commerce, and creative production.
+
+My background connects two worlds: the discipline of Army leadership, resource management, and asset accountability—and the experimentation of building brands, software, and creative tools. I bring that combination to business problems that need both a practical system and a compelling user experience.
+
+I founded **Hustler Dior**, lead **Skooby.app**, and build **Tech4Help** programs around technology access and digital skills. My creative work spans design, branding, music production, and audio engineering.
+
+| Leadership | Product & business | Creative range |
+| :--- | :--- | :--- |
+| Led operations for **36 service members** | Founder working across commerce, Web3, and community technology | **15+ years** across design, branding, and audio |
+| Accountability for **six-figure assets** | Connect customer needs, workflows, UX, and delivery | Build the identity and the experience around the product |
+
+## Selected projects
+
+### 01 / Skooby — make on-chain activity understandable
+
+**Public wallet research, transaction maps, and source-linked case files.**
+
+Skooby translates a Bitcoin or Ethereum address into a readable investigation view. Its documented features include transaction graphs, shareable case cards, market data, and wallet integrations.
+
+- **Engineering focus:** exact satoshi/wei arithmetic, provider timestamps, bounded samples, and explicit data limitations.
+- **Product focus:** research without connecting a wallet; locally generated case-card images.
+- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Privy, Wagmi, Viem, TanStack Query.
+- **Current boundaries:** live analysis depends on data providers; shared reports require Redis. Automatic watchlist notifications are not implemented.
+
+[Explore the repository →](https://github.com/Swervegod1/skooby-app) · [Visit Skooby →](https://skooby.app)
+
+### 02 / Hustler Dior — brand identity meets commerce engineering
+
+**An editorial streetwear storefront with interactive product experiences.**
+
+A Next.js storefront connecting an original visual identity with product discovery, variant selection, a persistent shopping bag, and Printful catalog integration.
+
+- **Engineering focus:** server-side catalog handling, validated variants, signed webhook handlers, and payment-to-fulfillment integration code.
+- **Experience focus:** an interactive 3D chrome pendant, motion, product cards, and accessible shopping dialogs.
+- **Stack:** Next.js, TypeScript, Tailwind CSS, Framer Motion, React Three Fiber, Three.js, Zustand.
+- **Current boundaries:** payment and paid AI features require separate activation and live verification; see the repository's validation notes.
+
+[Explore the repository →](https://github.com/Swervegod1/hustlerdior) · [Visit Hustler Dior →](https://hustlerdior.com)
+
+### 03 / DLSS5 FOR PS5 — local video-processing experiment
+
+**An unofficial PC-side enhancer for Remote Play and capture-card video.**
+
+A browser-based experiment in WebGL 2 spatial upscaling, sharpening, contrast, and before/after comparison, with local processing and no model downloads.
+
+- **Engineering focus:** a self-contained rendering pipeline and adjustable visual controls.
+- **Stack:** HTML, JavaScript, WebGL 2, GLSL, with an optional Python localhost launcher.
+- **Status:** experimental preview; live PS5 hardware, capture-card compatibility, and latency remain unverified.
+- **Identity:** this is an independent project name. It is not NVIDIA DLSS, Sony PSSR, or native PS5 software.
+
+[Explore the repository →](https://github.com/Swervegod1/dlss5-for-ps5) · [Read validation →](https://github.com/Swervegod1/dlss5-for-ps5/blob/main/VALIDATION.md)
+
+*Project summaries reflect repository documentation reviewed November 5, 2026. Follow each project's validation notes for its current implementation and deployment status.*
+
+## What I bring
+
+| Area | How I contribute |
+| :--- | :--- |
+| **AI & automation** | Agent workflows, LLM-assisted applications, prompt systems, generative content workflows, and repeatable business processes |
+| **Software & web** | Python, JavaScript, TypeScript, React/Next.js, HTML/CSS, APIs, and interfaces shaped around user needs |
+| **Cloud & infrastructure** | Linux/Debian, Docker, cloud services, networking, Microsoft 365, endpoint support, and deployment workflows |
+| **Security & reliability** | Access discipline, incident triage, endpoint maintenance, asset accountability, documentation, and risk-aware operations |
+| **Data & enterprise platforms** | Analytics-informed iteration; experience spanning Power BI, Adobe Experience Cloud, and business systems |
+| **Creative technology** | Brand systems, UX, visual design, music production, audio engineering, and interactive media |
+| **Leadership & execution** | Team leadership, procurement, vendor coordination, resource management, compliance, and operational continuity |
+
+## Experience
+
+**Creative Director & AI Automation Lead — Crown and Concrete / Local Retail Partners**  
+*2025–present · Virginia Beach, VA*  
+Design AI-powered workflows and digital experiences that connect brand strategy, content production, web/UX, and small-business operations.
+
+**Staff Sergeant — U.S. Army, retired**  
+*Funds management · Technical operations · Asset accountability*  
+Led cross-functional operations for 36 service members; managed sensitive assets, procurement, vendor coordination, documentation, and mission support.
+
+**District Manager — National Service Corporation**  
+*2016–2018 · IT systems & security operations*  
+Supported business technology across locations, coordinating endpoint support, user access, connectivity, vendors, and staff adoption of enterprise systems.
+
+**IT & Cybersecurity Support Specialist — Interstate Recovery Service**  
+*2014–2016*  
+Supported workstations, accounts, applications, backups, endpoint maintenance, troubleshooting, and secure handling of operational information.
+
+**Additional leadership:** Verizon, Vans, GNC, and Lowe's—retail operations, customer service, team development, enterprise systems, and financial controls.
+
+[Read the expanded professional résumé →](RESUME.md)
+
+## Ventures & community
+
+| Venture | Mission | Link |
+| :--- | :--- | :--- |
+| **Hustler Dior** | Independent streetwear, tactical luxury, and digital commerce | [hustlerdior.com](https://hustlerdior.com) |
+| **Skooby** | Web3 research and accessible crypto intelligence | [skooby.app](https://skooby.app) |
+| **Tech4Help** | Device access, refurbishment, and digital skills for veterans, families, and the community | [tech4help.org](https://tech4help.org) |
+| **Crown & Concrete** | Creative direction, brand development, and AI-powered workflows | [crownandconcrete.com](https://crownandconcrete.com) |
+| **The Podcast Doctor / Swerve God** | Audio production, editing, creative direction, and original music | [Start a conversation](mailto:Chase@crownandconcrete.com) |
+
+## Education & continued development
+
+- **ECPI University** — User Experience and Web Development; enrolled 2026.
+- **Central Texas College** — Associate of General Studies, 2025; **3.8 GPA**.
+- Professional development spans AI, Microsoft cloud and security, Google Cloud, Adobe platforms, networking, cybersecurity, and project leadership. [View the résumé's credential inventory](RESUME.md#credential-inventory).
+
+## Explore all 77 public repositories
+
+**[Open the complete repository directory →](REPOSITORIES.md)**
+
+The directory links **12 standalone repositories** and **65 forks**, with upstream attribution. A standalone repository is a GitHub classification, not a claim that every line is original. Forks are part of my exploration and reference collection; their presence does not imply upstream authorship or contribution.
+
+Private repositories are excluded from this public portfolio. The directory is a snapshot from **November 5, 2026**; [GitHub's repository tab](https://github.com/Swervegod1?tab=repositories) has the latest list.
+
+## Let's build something useful
+
+I'm interested in opportunities where **AI automation, software, creative technology, and disciplined execution** come together: product development, technical operations, consulting, and collaborations that improve access to technology.
+
+**[Chase@crownandconcrete.com](mailto:Chase@crownandconcrete.com)**  
+[GitHub](https://github.com/Swervegod1) · [Crown & Concrete](https://crownandconcrete.com) · [Hustler Dior](https://hustlerdior.com) · [Skooby](https://skooby.app) · [Tech4Help](https://tech4help.org)
 
 ---
 
-# ✏️ Register
-> If you want a visual guide, check out [this blog post](https://blog.wharrison.com.au/2024/07/is-a-dev/).
-
-- [Fork](https://github.com/is-a-dev/register/fork) the repository.
-- Follow the instructions on our [documentation](https://docs.is-a.dev).
-  - Do not use AI to generate your request, it **WILL** always get it wrong and will delay you getting a domain.
-- Once you open your pull request (PR), it will be reviewed. *Keep an eye on it in case changes are needed!*
-   - If changes have been requested, please make the specified changes otherwise **you will be rejected**.
-- Once your PR is merged, your DNS records should be published with-in a few minutes.
-- Enjoy your new `.is-a.dev` subdomain! Please consider leaving a star ⭐️ to help support us!
-
----
-
-## ⛔ Report Abuse
-If you find any subdomains being abused or breaking our [ToS](https://is-a.dev/terms), please report them by [creating an issue](https://github.com/is-a-dev/register/issues/new?assignees=&labels=report-abuse&projects=&template=report-abuse.md&title=Report+abuse) with relevant evidence.
-
----
-
-## 💖 Supporting Us
-If you would like to help support us, please consider [donating](https://donate.is-a.dev) or [sponsoring](https://donate.is-a.dev/sponsor).
-
-We are proudly supported by Cloudflare's [Project Alexandria](https://www.cloudflare.com/lp/project-alexandria) program for our DNS management.
-
-We would like to thank all of our current and past [supporters](https://is-a.dev/thanks).
+<sub>This personal portfolio is hosted in the Chasestemple repository, originally forked from is-a-dev/register. The original project documentation is preserved in <a href="UPSTREAM_README.md">UPSTREAM_README.md</a>; upstream code and licensing remain attributed to their respective authors.</sub>
