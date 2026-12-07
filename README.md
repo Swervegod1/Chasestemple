@@ -1,13 +1,15 @@
+![CHASE WILLIAM STEMPLE — AI AUTOMATION  /  SOFTWARE  /  CREATIVE TECHNOLOGY](docs/media/portfolio-cover.svg)
+
 <div align="center">
 
-# CHASE WILLIAM STEMPLE
+# Chase William Stemple — AI Automation & Software Portfolio
 ### AI & Automation · Software & Web · Cybersecurity · Technical Operations
 
 **Founder. Builder. Creative Director. Retired U.S. Army Staff Sergeant.**
 
-*I turn ambitious ideas into practical systems, digital products, and experiences people can use.*
+*AI Automation & Software Portfolio*
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE-77_PUBLIC_REPOSITORIES-111827?style=for-the-badge)](REPOSITORIES.md)
+[![Portfolio](https://img.shields.io/badge/EXPLORE-PUBLIC_REPOSITORIES-111827?style=for-the-badge)](REPOSITORIES.md)
 [![Resume](https://img.shields.io/badge/READ-PROFESSIONAL_RESUME-2563EB?style=for-the-badge)](RESUME.md)
 [![Contact](https://img.shields.io/badge/LET'S-BUILD_SOMETHING-16A34A?style=for-the-badge)](mailto:Chase@crownandconcrete.com)
 
@@ -19,7 +21,7 @@
 
 ---
 
-## Build systems. Create culture. Expand access.
+## From Army operations to AI product development
 
 I'm Chase: a technology builder and entrepreneur working across AI automation, web development, security-conscious operations, digital commerce, and creative production.
 
@@ -31,6 +33,8 @@ I founded **Hustler Dior**, lead **Skooby.app**, and build **Tech4Help** program
 | :--- | :--- | :--- |
 | Led operations for **36 service members** | Founder working across commerce, Web3, and community technology | **15+ years** across design, branding, and audio |
 | Accountability for **six-figure assets** | Connect customer needs, workflows, UX, and delivery | Build the identity and the experience around the product |
+
+[LinkedIn](https://www.linkedin.com/in/chasestemple/) · [Project press kit](PRESS.md)
 
 ## Selected projects
 
@@ -121,15 +125,15 @@ Supported workstations, accounts, applications, backups, endpoint maintenance, t
 
 ## Education & continued development
 
-- **ECPI University** — User Experience and Web Development; enrolled 2026.
+- **ECPI University** — Information Technology / Software Development, in progress.
 - **Central Texas College** — Associate of General Studies, 2025; **3.8 GPA**.
 - Professional development spans AI, Microsoft cloud and security, Google Cloud, Adobe platforms, networking, cybersecurity, and project leadership. [View the résumé's credential inventory](RESUME.md#credential-inventory).
 
-## Explore all 77 public repositories
+## Explore the public repository directory
 
 **[Open the complete repository directory →](REPOSITORIES.md)**
 
-The directory links **12 standalone repositories** and **65 forks**, with upstream attribution. A standalone repository is a GitHub classification, not a claim that every line is original. Forks are part of my exploration and reference collection; their presence does not imply upstream authorship or contribution.
+The directory links standalone repositories and forks, with upstream attribution. A standalone repository is a GitHub classification, not a claim that every line is original. Forks are part of my exploration and reference collection; their presence does not imply upstream authorship or contribution.
 
 Private repositories are excluded from this public portfolio. The directory is a snapshot from **November 5, 2026**; [GitHub's repository tab](https://github.com/Swervegod1?tab=repositories) has the latest list.
 
