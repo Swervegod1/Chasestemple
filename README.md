@@ -7,7 +7,7 @@
 
 **Founder. Builder. Creative Director. Retired U.S. Army Staff Sergeant.**
 
-*AI Automation & Software Portfolio*
+*I build AI workflows, web products, and tools that make technology easier to use. I bring Army operations discipline and the ear of an independent producer to the work.*
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE-PUBLIC_REPOSITORIES-111827?style=for-the-badge)](REPOSITORIES.md)
 [![Resume](https://img.shields.io/badge/READ-PROFESSIONAL_RESUME-2563EB?style=for-the-badge)](RESUME.md)
