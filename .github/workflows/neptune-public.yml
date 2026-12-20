@@ -1,0 +1,36 @@
+name: Neptune public check
+on:
+  push:
+    branches: [neptune-field-guide]
+    paths: ['.github/workflows/neptune-public.yml','neptune/index.html']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check public pages and notify IndexNow only after ownership proof
+        run: |
+          python3 - <<'PY'
+          import urllib.request as u,urllib.parse as p,urllib.robotparser as rob,xml.etree.ElementTree as ET,json,re
+          base="https://chase-william-stemple.round-chick-0490.chatgpt.site"
+          def get(route):
+              with u.urlopen(base+route,timeout=15) as r:
+                  print(route,r.status,r.geturl(),r.headers.get('X-Robots-Tag'))
+                  assert r.status==200 and r.geturl()==base+route and 'noindex' not in str(r.headers.get('X-Robots-Tag')).lower()
+                  return r.read().decode()
+          rules=rob.RobotFileParser()
+          rules.parse(get('/robots.txt').splitlines())
+          urls=[e.text for e in ET.fromstring(get('/sitemap.xml')).iter() if e.tag.endswith('}loc')]
+          assert len(urls)==33 and all(url.startswith(base+'/') and rules.can_fetch('bingbot',url) for url in urls)
+          for route in ['/','/projects/','/tools/time/']:
+              html=get(route)
+              assert 'noindex' not in html.lower() and 'rel="canonical" href="'+base+route+'"' in html
+          key='7d5fbc0a6d97017ebaaee0580ab54c2e'
+          assert get('/'+key+'.txt').strip()==key
+          payload=dict(host=p.urlsplit(base).hostname,key=key,urlList=urls)
+          req=u.Request('https://api.indexnow.org/indexnow',json.dumps(payload).encode(),{'Content-Type':'application/json'})
+          with u.urlopen(req,timeout=20) as r: print('IndexNow response',r.status,len(urls))
+          PY
