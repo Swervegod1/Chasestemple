@@ -1,5 +1,11 @@
 name: Neptune public check
 on:
+  workflow_dispatch:
+    inputs:
+      notify:
+        description: Notify IndexNow for a changed release
+        type: boolean
+        default: false
   push:
     branches: [neptune-field-guide]
     paths: ['.github/workflows/neptune-public.yml','neptune/index.html']
@@ -15,7 +21,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import urllib.request as u,urllib.parse as p,urllib.robotparser as rob,xml.etree.ElementTree as ET,json,re
-          base="https://chase-william-stemple.round-chick-0490.chatgpt.site"
+          base="https://stemple.pro"
           def get(route):
               with u.urlopen(base+route,timeout=15) as r:
                   print(route,r.status,r.geturl(),r.headers.get('X-Robots-Tag'))
@@ -24,12 +30,13 @@ jobs:
           rules=rob.RobotFileParser()
           rules.parse(get('/robots.txt').splitlines())
           urls=[e.text for e in ET.fromstring(get('/sitemap.xml')).iter() if e.tag.endswith('}loc')]
-          assert len(urls)==33 and all(url.startswith(base+'/') and rules.can_fetch('bingbot',url) for url in urls)
+          assert len(urls)>=35 and all(url.startswith(base+'/') and rules.can_fetch('bingbot',url) for url in urls)
           for route in ['/','/projects/','/tools/time/']:
               html=get(route)
               assert 'noindex' not in html.lower() and 'rel="canonical" href="'+base+route+'"' in html
           key='7d5fbc0a6d97017ebaaee0580ab54c2e'
           assert get('/'+key+'.txt').strip()==key
+          if "${{ inputs.notify }}"!="true": raise SystemExit(0)
           payload=dict(host=p.urlsplit(base).hostname,key=key,urlList=urls)
           req=u.Request('https://api.indexnow.org/indexnow',json.dumps(payload).encode(),{'Content-Type':'application/json'})
           with u.urlopen(req,timeout=20) as r: print('IndexNow response',r.status,len(urls))
